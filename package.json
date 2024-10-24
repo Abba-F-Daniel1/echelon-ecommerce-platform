@@ -1,0 +1,28 @@
+{
+  "name": "echelon-ecommerce-platform",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "**ECHELON** is an e-commerce platform connecting Nigerian consumers with both international luxury brands and emerging African designers. The platform overcomes shipping barriers, currency issues, and increases visibility for African brands. It offers a seamless shopping experience with global shipping, local payment options, and tailored promotions.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon backend/index.js",
+    "start": "node backend/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/cookie-parser": "^1.4.7",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "echelon-ecommerce-platform": "file:",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.7.2",
+    "nodemailer": "^6.9.15",
+    "nodemon": "^3.1.7"
+  }
+}
